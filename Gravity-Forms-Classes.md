@@ -1,6 +1,8 @@
 ## Form classes
 `.inline`  Fields will display inline and not wrap 
 
+`.gf_submit_full`  Submit button will span full width of form
+
 ## Field classes
 `.gf_no_margin`  No margin bottom
 
